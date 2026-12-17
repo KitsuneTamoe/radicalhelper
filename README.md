@@ -1,4 +1,4 @@
-# radicalhelper
+# Radical Helper
 
 Данный скрипт является для Arizona Role Play, данный скрипт работает только там.
 
