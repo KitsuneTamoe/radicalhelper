@@ -11,8 +11,8 @@ local moonloader = require 'moonloader'
 local json = require 'json'
 
 local SCRIPT_VERSION = tostring(thisScript().version or "1.3.0")
-local UPDATE_CHECK_URL = 'https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPO/main/listwhupdate.json'
-local UPDATE_SCRIPT_URL = 'https://raw.githubusercontent.com/YOUR_GITHUB_USER/YOUR_REPO/main/WHWINTER.lua'
+local UPDATE_CHECK_URL = 'https://raw.githubusercontent.com/KitsuneTamoe/radicalhelper/refs/heads/main/listwhupdate.json'
+local UPDATE_SCRIPT_URL = 'https://raw.githubusercontent.com/KitsuneTamoe/radicalhelper/refs/heads/main/WHWINTER.lua'
 local CONTACT_TG = '@encorestudia'
 local CONTACT_DS = ''
 local CONTACT_AUTHOR = 'ENCORE STUDIA'
